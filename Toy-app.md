@@ -23,5 +23,3 @@
 ### 3.4 Inheritance hierarchies
 
 ### 3.5 Deploying the toy app
-
-## 4 Conclusion
