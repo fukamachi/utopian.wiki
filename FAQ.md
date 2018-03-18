@@ -1,4 +1,4 @@
-# Q&A in use
+# FAQ
 
 ## Routing
 Q: How can I check the routing as "rake routes" on Rails?
