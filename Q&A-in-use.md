@@ -1,7 +1,7 @@
 # Q&A in use
 
 ## Routing
-Q: How can I check the routing as you do "rake routes" on Rails?
+Q: How can I check the routing as "rake routes" on Rails?
 
 A: 
 
