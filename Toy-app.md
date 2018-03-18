@@ -1,6 +1,4 @@
-# Developing a toy app
-
-I refer to the structure of Ruby on Rails Tutorial.
+# Toy app
 
 ## 1 Planning the application
 
