@@ -1,4 +1,4 @@
-# Developing a toy app, Microposts
+# Developing a toy app
 
 I refer to the structure of Ruby on Rails Tutorial.
 
